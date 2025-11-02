@@ -22,13 +22,12 @@ import {
 // 4. Under "Your apps", click the Web icon (</>).
 // 5. Register the app (nickname: 'zenny') and copy the config object here.
 const firebaseConfig = {
-  apiKey: "AIzaSyC0B7YwCtCiAaiDpCgbf8CO2O2TnHLa5S0",
-  authDomain: "zenny-a953a.firebaseapp.com",
-  projectId: "zenny-a953a",
-  storageBucket: "zenny-a953a.firebasestorage.app",
-  messagingSenderId: "627105778323",
-  appId: "1:627105778323:web:502d29991c9dd96ce09b66",
-  measurementId: "G-9E50Y0ER5B"
+  apiKey: import.meta.env.VITE_API_KEY,
+  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_APP_ID,
 };
 
 // --- App & Firebase Initialization ---
